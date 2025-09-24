@@ -26,5 +26,7 @@ O projeto está na fase inicial de implementação, com foco na construção de 
 ## Próximos Passos
 
 1.**Integração com a Engine de Inferência**: O backend enviará as imagens recebidas para um modelo de inteligência artificial pré-treinado para gerar predições.
+
 2.**Avaliação de Desempenho**: Testes de carga serão realizados para avaliar o desempenho da solução em cenários complexos, como a inferência de modelos de IA e a sincronização com dispositivos.
-3. **Desenvolvimento Mobile**: Extensão da interface para dispositivos móveis usando React Native.
+
+3.**Desenvolvimento Mobile**: Extensão da interface para dispositivos móveis usando React Native.
